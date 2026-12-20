@@ -53,6 +53,8 @@ The trained models and preprocessing files were saved using Pickle and uploaded 
 ## Project Files
 - `Student_Performance_Project (1).ipynb`: Complete Google Colab notebook.
 - `StudentsPerformance.csv`: Original dataset.
+cleaned_dataset.csv :Cleaned dataset after preprocessing
+modified_dataset.csv :Modified dataset before cleaning
 - `linear_regression.pkl`
 - `random_forest_regressor.pkl`
 - `logistic_regression.pkl`
